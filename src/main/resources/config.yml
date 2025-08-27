@@ -1,0 +1,5 @@
+# BedrockCombatFix Configuration
+
+# Global damage multiplier applied to Bedrock players.
+# Use this to balance Bedrock combat to feel like Java.
+damage-multiplier: 1.2
